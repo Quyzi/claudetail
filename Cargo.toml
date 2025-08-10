@@ -1,6 +1,46 @@
 [package]
 name = "claudetail"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+
+[[bin]]
+name = "claudetail"
+path = "src/main.rs"
+
+[[bin]]
+name = "simple_test"
+path = "src/simple_test.rs"
+
+[[bin]]
+name = "working_tail"
+path = "src/working_tail.rs"
+
+[[bin]]
+name = "final_tail"
+path = "src/final_tail.rs"
+
+[[bin]]
+name = "tail_cli"
+path = "src/claudetail.rs"
+
+[[bin]]
+name = "robust_tail"
+path = "src/robust_tail.rs"
+
+[[bin]]
+name = "minimal_tail"
+path = "src/minimal_tail.rs"
+
+[[bin]]
+name = "demo_tail"
+path = "src/demo_tail.rs"
+
+[profile.release]
+panic = "abort"
+lto = true
+strip = true
+
+[profile.dev]
+panic = "abort"
